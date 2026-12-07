@@ -17,16 +17,6 @@ swamp-vault - a zero-knowledge vault for notes and passwords. Everything is encr
 - Self-hosted on a single VPS: Docker Compose with PostgreSQL, API and a TLS edge, same-origin API, backups verified by a restore test.
 
 Code: https://github.com/Garbuzov/swamp-vault
-Demo: https://vault.swampfrog.ru/ (registration is closed; the demo is a showcase, not a service)
-
-local-ai-dev-harness - the agent setup I use daily, published so others can adapt it.
-
-- Two agent presets: light (one MCP server, ~1,307 tokens of overhead per request) and full (~15,567). Choosing per task instead of enabling everything is the single biggest cost lever.
-- 10 engineering skills: code review, browser debugging, performance audits, git workflow, Node API scaffolding, interview preparation, vetting third-party skills.
-- 4 tools: a scanner for untrusted third-party agent instructions, an MCP token-cost meter, a preset validator and a spend report.
-- A verified React + TypeScript scaffold with strict types, tests and CI.
-
-Every number in that repository was measured, not estimated.
 
 What I do at work
 
@@ -44,7 +34,7 @@ Stack
 
 TypeScript · React · Next.js · Vue · MobX · Redux · Vite · Playwright · Vitest · Node.js · Fastify · PostgreSQL · WebCrypto · C# (reading and patching) · Docker · CI/CD
 
-MCP · local models (Ollama) · agent presets · prompt and context cost control
+MCP · local models (Ollama) · prompt and context cost control
 
 Contact
 
